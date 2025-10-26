@@ -815,24 +815,3 @@ The assignment successfully bridged theoretical concepts with practical implemen
 
 ---
 
-## Repository Structure
-```
-.
-├── README.md
-├── question1.c                 (Binary Search)
-├── question2.c                 (Bubble Sort)
-├── question3.c                 (Missing Number)
-├── question4.c                 (String Operations)
-├── question5.c                 (Efficient Matrix Storage)
-├── question6.c                 (Sparse Matrix Operations)
-├── question7.c                 (Count Inversions)
-├── question8.c                 (Count Distinct Elements)
-├── additional_question1.c      (Pairs with Difference K)
-├── additional_question2.c      (String Split Challenge)
-├── additional_question3.c      (String Anagrams)
-├── additional_question4.c      (Dutch National Flag)
-└── additional_question5.c      (Duplicate Zeros)
-```
-
-## License
-This project is licensed under the MIT License.
